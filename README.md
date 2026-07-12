@@ -1,19 +1,33 @@
 # SaaS Analytics Dashboard
 
-A modern SaaS Analytics Dashboard built using React, Vite and Tailwind CSS.
+A responsive SaaS Analytics Dashboard built using React.js and Tailwind CSS for visualizing business metrics, customer insights, reports, and analytics through a clean and modern user interface.
+
+---
+
+## Intern Details
+
+- **Intern ID:** CT-2827
+- **Full Name:** Tejashree D L
+- **No. of Weeks:** 6 Weeks
+- **Project Name:** SaaS Analytics Dashboard
+- **Project Scope:** Frontend Development
+
+---
 
 ## Features
 
-- Dashboard Overview
-- Analytics Charts
-- Customer Management (CRUD)
-- Reports Management
+- Interactive Dashboard
+- Analytics Page
+- Customer Management
+- Reports Section
 - Settings Page
-- Responsive Sidebar
-- Responsive Navbar
 - Search Functionality
-- Local Storage
-- React Context API
+- Notifications
+- Sidebar Navigation
+- Responsive Layout
+- Charts & Graphs
+
+---
 
 ## Tech Stack
 
@@ -24,31 +38,50 @@ A modern SaaS Analytics Dashboard built using React, Vite and Tailwind CSS.
 - Recharts
 - Lucide React
 - Context API
-- Local Storage
+- JavaScript (ES6+)
+- HTML5
+- CSS3
 
-## Installation
-
-```bash
-npm install
-npm run dev
-```
+---
 
 ## Project Structure
 
 ```
 src/
- ├── components/
- ├── context/
- ├── pages/
- ├── assets/
- ├── App.jsx
- └── main.jsx
+│── components/
+│── pages/
+│── context/
+│── assets/
+│── App.jsx
+│── main.jsx
 ```
 
-## Future Enhancements
+---
 
-- Backend Integration
-- Authentication
-- Database
-- Role-based Access
-- Real-time Notifications
+##  Installation
+
+```bash
+git clone <repository-url>
+cd saas_dashboard
+npm install
+npm run dev
+```
+
+---
+
+## Screenshots
+
+<img width="1366" height="768" alt="Screenshot 2026-07-12 135736" src="https://github.com/user-attachments/assets/c70656ee-bfb6-4a64-914e-c55da2aaf3ad" />
+
+
+---
+
+## Documentation
+
+This project demonstrates the development of a modern SaaS dashboard using React.js. It focuses on responsive layouts, reusable components, state management, and interactive data visualization using charts.
+
+---
+
+## Developed By
+
+**Tejashree D L**
