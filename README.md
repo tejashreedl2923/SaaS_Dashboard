@@ -73,6 +73,9 @@ npm run dev
 
 <img width="1366" height="768" alt="Screenshot 2026-07-12 135736" src="https://github.com/user-attachments/assets/c70656ee-bfb6-4a64-914e-c55da2aaf3ad" />
 
+<img width="1366" height="768" alt="Screenshot 2026-07-12 135727" src="https://github.com/user-attachments/assets/3efe8403-5339-482e-aaff-50c7c93141b9" />
+
+<img width="1366" height="768" alt="Screenshot 2026-07-12 135736" src="https://github.com/user-attachments/assets/b1f4c628-3efe-4de2-9ec2-30ac9c9c0403" />
 
 ---
 
